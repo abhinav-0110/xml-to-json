@@ -1,0 +1,262 @@
+"Body" : {
+    "LST_SUBResponse" : {
+      "Result" : {
+        "ResultCode" : "0",
+        "ResultDesc" : "SUCCESS0001:Operation is successful",
+        "ResultData" : {
+          "Group" : [ {
+            "Group" : [ {
+              "HLRSN" : "1",
+              "IMSI" : "639110000002567"
+            }, {
+              "ISDN" : "254120871029"
+            }, {
+              "CardType" : "USIM",
+              "NAM" : "BOTH",
+              "CATEGORY" : "COMMON",
+              "SUB_AGE" : "0"
+            } ]
+          }, {
+            "Name" : "\"LOCK\"",
+            "GSM_IC" : "FALSE",
+            "GSM_OC" : "FALSE"
+          }, {
+            "GPRSLOCK" : "FALSE"
+          }, {
+            "Name" : "\"SABLOCK\"",
+            "SABLOCK_IC" : "FALSE",
+            "SABLOCK_OC" : "FALSE"
+          }, {
+            "Name" : "\"Basic Service\"",
+            "Group" : [ {
+              "TS" : [ "Telephony (TS11)", "Emergency Call (TS12)", "Short Message MT_PP (TS21)", "Short Message MO_PP (TS22)" ]
+            }, {
+              "BS" : "General-dataCDA (BS20)"
+            } ]
+          }, {
+            "DEFAULTCALL_TS" : "Telephony (TS11)"
+          }, {
+            "Name" : "\"ODB Data\"",
+            "ODBSS" : "FALSE",
+            "ODBOC" : "NOBOC",
+            "ODBIC" : "NOBIC",
+            "ODBPB1" : "FALSE",
+            "ODBPB2" : "FALSE",
+            "ODBPB3" : "FALSE",
+            "ODBPB4" : "FALSE",
+            "ODBENTE" : "FALSE",
+            "ODBINFO" : "FALSE",
+            "ODBROAM" : "NOBAR",
+            "ODBRCF" : "NOBRCF",
+            "ODBECT" : "NOBECT",
+            "ODBDECT" : "FALSE",
+            "ODBMECT" : "FALSE",
+            "ODBPOS" : "NOBPOS",
+            "ODBPOSTYPE" : "BOTH",
+            "ODBENTEROAM" : "FALSE",
+            "ODBINFOROAM" : "FALSE"
+          }, {
+            "Name" : "\"SS Data\"",
+            "Group" : [ {
+              "CFU" : "PROV",
+              "CFU_NCS" : "FALSE",
+              "CFU_COU" : "SUBSCRIBER"
+            }, {
+              "CFU_BSG" : "ALL",
+              "CFU_STATUS" : "PROV"
+            }, {
+              "CFB" : "PROV",
+              "CFB_NFS" : "FALSE",
+              "CFB_NCS" : "FALSE",
+              "CFB_COU" : "SUBSCRIBER"
+            }, {
+              "CFB_BSG" : "ALL",
+              "CFB_STATUS" : "PROV"
+            }, {
+              "CFNRY" : "PROV",
+              "CFNRY_NFS" : "FALSE",
+              "CFNRY_NCS" : "FALSE",
+              "CFNRY_COU" : "SUBSCRIBER"
+            }, {
+              "CFNRY_BSG" : "ALL",
+              "CFNRY_STATUS" : "PROV"
+            }, {
+              "CFNRC" : "PROV",
+              "CFNRC_NCS" : "TRUE",
+              "CFNRC_COU" : "SUBSCRIBER"
+            }, {
+              "CFNRC_BSG" : "ALL",
+              "CFNRC_STATUS" : "PROV"
+            }, {
+              "CFD" : "NOTPROV"
+            }, {
+              "BAOC" : "NOTPROV",
+              "BOIC" : "NOTPROV",
+              "BOICEXHC" : "NOTPROV",
+              "BORO" : "NOTPROV",
+              "BAIC" : "NOTPROV",
+              "BICROAM" : "NOTPROV",
+              "CBCOU" : "SUBSCRIBER",
+              "CLIP" : "PROV",
+              "CLIR" : "NOTPROV",
+              "COLP" : "NOTPROV",
+              "COLR" : "NOTPROV",
+              "ECT" : "NOTPROV",
+              "CW" : "PROV",
+              "HOLD" : "PROV",
+              "MPTY" : "NOTPROV",
+              "MC" : "NOTPROV",
+              "AOCI" : "NOTPROV",
+              "AOCC" : "NOTPROV",
+              "CUG" : "NOTPROV",
+              "UUS1" : "NOTPROV",
+              "UUS2" : "NOTPROV",
+              "UUS3" : "NOTPROV",
+              "SMSCF" : "NOTPROV",
+              "plmn-specificSS-1" : "NOTPROV",
+              "plmn-specificSS-2" : "NOTPROV",
+              "plmn-specificSS-3" : "NOTPROV",
+              "plmn-specificSS-4" : "NOTPROV",
+              "plmn-specificSS-5" : "NOTPROV",
+              "plmn-specificSS-6" : "NOTPROV",
+              "plmn-specificSS-7" : "NOTPROV",
+              "plmn-specificSS-8" : "NOTPROV",
+              "plmn-specificSS-9" : "NOTPROV",
+              "plmn-specificSS-A" : "NOTPROV",
+              "plmn-specificSS-B" : "NOTPROV",
+              "plmn-specificSS-C" : "NOTPROV",
+              "plmn-specificSS-D" : "NOTPROV",
+              "plmn-specificSS-E" : "NOTPROV",
+              "plmn-specificSS-F" : "NOTPROV",
+              "CNAP" : "NOTPROV"
+            } ]
+          }, {
+            "Group" : [ {
+              "Name" : "\"O-CSI\"",
+              "OCSI_ID" : "1",
+              "OCSI_NAME" : "OCSI1",
+              "OCSISTATE" : "TRUE"
+            }, {
+              "Name" : "\"TIF-CSI\"",
+              "TIFCSI" : "NOTPROV"
+            } ]
+          }, {
+            "Name" : "\"GPRS Data\"",
+            "Group" : [ {
+              "CHARGE_GLOBAL" : "NONE"
+            }, {
+              "CNTXID" : "1",
+              "PDPTYPE" : "IPV4",
+              "ADDIND" : "DYNAMIC ADDRESS",
+              "VPLMN" : "FALSE",
+              "CHARGE" : "NORMAL",
+              "APNTPLID" : "1",
+              "QOSTPLID" : "1"
+            } ]
+          }, {
+            "SMDP" : "MSC",
+            "ALS" : "NOTPROV",
+            "VVDN" : "NOTPROV",
+            "ARD" : "NOTPROV",
+            "CARP" : "NOTPROV",
+            "RROption" : "ALL_PLMNS",
+            "VBS" : "NOTPROV",
+            "VGCS" : "NOTPROV",
+            "EMLPP" : "NOTPROV",
+            "FMInit" : "NOTPROV",
+            "FMSupervisor" : "NOTPROV",
+            "FMRemote" : "NOTPROV",
+            "IST" : "NOTPROV",
+            "DIC" : "NOTPROV"
+          }, {
+            "Name" : "\"Dynamic Status Information For GSM\"",
+            "BaocForVlrRestrict" : "FALSE",
+            "Group" : {
+              "MsPurgedForNonGprs" : "FALSE",
+              "VLRInHplmn" : "TRUE",
+              "VLRInHomeCountry" : "TRUE",
+              "VLRInArea" : "FALSE",
+              "RequireCheckSS" : "FALSE",
+              "RoamingRestrictInMscDueToUnsupportedFeature" : "FALSE",
+              "MscOrVlrAreaRoamingRestrict" : "FALSE",
+              "ODBarredForUnsupportedCamel" : "FALSE",
+              "SupportedCamelPhase1" : "FALSE",
+              "SupportedCamelPhase2" : "FALSE",
+              "SupportedCamelPhase3" : "FALSE",
+              "SupportedCamelPhase4" : "FALSE",
+              "SRIMsrnCfActive" : "TRUE",
+              "ZoneCodeStatusAtMsc" : "zoneCodesSupported",
+              "longGroupIDSupported" : "FALSE",
+              "basicISTSupported" : "FALSE",
+              "istCommandSupported" : "FALSE",
+              "SuperChargerSupportedForGsm" : "FALSE",
+              "ECATEGORYAtMsc" : "FALSE",
+              "CS-MSISDN-LESS" : "FALSE",
+              "CsUplStatus" : "Normal"
+            }
+          }, {
+            "Name" : "\"Dynamic Status Information For GPRS\"",
+            "SgsnInHplmn" : "TRUE",
+            "MsPurgedForGprs" : "FALSE",
+            "SgsnInHomeCountry" : "TRUE",
+            "SgsnInArea" : "FALSE",
+            "RoamingRestrictInSgsnDueToUnsupportedFeature" : "FALSE",
+            "SgsnAreaRoamingRestrict" : "FALSE",
+            "ODBarredForUnsupportedCamelForGprs" : "FALSE",
+            "PS-MSISDN-LESS" : "FALSE",
+            "PsUplStatus" : "Normal"
+          }, {
+            "SupportedCamelPhase3_SGSN" : "FALSE",
+            "SupportedCamelPhase4_SGSN" : "FALSE",
+            "SuperChargerSupportedForGprs" : "networkNode_AreaRestricted",
+            "ZoneCodeStatusAtSgsn" : "zoneCodesSupported"
+          }, {
+            "Name" : "\"Short Message Dynamic Data for GSM\"",
+            "MCEFforGSM" : "FALSE",
+            "MNRF" : "TRUE",
+            "MNRRforGSM" : "No Reason for Non-GPRS"
+          }, {
+            "Name" : "\"Short Message Dynamic Data for GPRS\"",
+            "MCEFforGPRS" : "FALSE",
+            "MNRG" : "TRUE",
+            "MNRRforGPRS" : "No Reason",
+            "SupportedShortMessageMTPP" : "TRUE",
+            "SupportedShortMessageMOPP" : "TRUE"
+          }, {
+            "Name" : "\"ShortMessage Center Information\"",
+            "SC" : "254120000604"
+          }, {
+            "Name" : "\"ODB Supported Features For GSM\"",
+            "BarredSSAccess" : "TRUE",
+            "BarredOutgoingEntertainmentCall" : "TRUE",
+            "BarredOutgoingInformationCall" : "TRUE",
+            "SupGSMODB-BarredOutgoingInternationalCallExHC" : "TRUE",
+            "SupGSMODB-BarredOutgoingInternationalCall" : "TRUE",
+            "SupGSMODB-BarredAllOutgoingCall" : "TRUE",
+            "BarredAllECT" : "TRUE",
+            "BarredChargeableECT" : "TRUE",
+            "BarredInternationalECT" : "TRUE",
+            "BarredInterzonalECT" : "TRUE",
+            "BarredDECT" : "TRUE",
+            "BarredMECT" : "TRUE"
+          }, {
+            "Name" : "\"ODB Supported Features For GPRS\"",
+            "SupGPRSODB-BarredAllOutgoingCall" : "TRUE",
+            "SupGPRSODB-BarredOutgoingInternationalCall" : "TRUE",
+            "SupGPRSODB-BarredOutgoingInternationalCallExHC" : "TRUE",
+            "BarringofPacketOrientedServices" : "TRUE"
+          }, {
+            "Name" : "\"Supported LCS\"",
+            "MSCSupportedLCSCapabilitySet1" : "FALSE",
+            "MSCSupportedLCSCapabilitySet2" : "FALSE",
+            "SGSNSupportedLCSCapabilitySet2" : "FALSE"
+          }, {
+            "Name" : "\"Featured Service Supported Features\"",
+            "ALS_DYN" : "FALSE",
+            "VVDN_DYN" : "FALSE"
+          } ]
+        }
+      }
+    }
+  }
+}
